@@ -162,7 +162,7 @@ push(value) {
 
 ## Case 3: List with one item
 
--   \***\*Steps:**
+-   **Steps:**
     -   Set `head` and `tail` to `null`
         <img src="https://github.com/uzaaaiiir/dsa-javascript/blob/main/img/2-linked-list/16-linked-list-pop.png" alt="Move tail pointer to new node" width="800" height="auto"/>
 
