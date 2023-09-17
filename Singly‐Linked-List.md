@@ -4,7 +4,7 @@
 
 <img src="https://github.com/uzaaaiiir/dsa-javascript/blob/main/img/2-linked-list/1-linked-list.png" width="800" height="auto"/>
 
--   \***\*\*\*\*\***\*\*\***\*\*\*\*\***Linked List\***\*\*\*\*\***\*\*\***\*\*\*\*\***
+-   **Linked List**
     -   `head` — pointer to the first item in the list
     -   `tail` — pointer to the last item in the list
     -   `node` — item in the list
