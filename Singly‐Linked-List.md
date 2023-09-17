@@ -1,4 +1,5 @@
 # Linked List
+* [Linked List Full Code](https://github.com/uzaaaiiir/dsa-javascript/blob/main/linked-list.js)
 
 # Linked List
 
